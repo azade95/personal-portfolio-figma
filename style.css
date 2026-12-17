@@ -1,0 +1,285 @@
+@import url("https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: rgb(249, 250, 255);
+}
+
+.container {
+  width: 80%;
+  margin: 0 auto;
+}
+
+header {
+  padding: 12px 0;
+  .container {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    z-index: 9;
+    .logo {
+      p {
+        font-family: "Comfortaa", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 700;
+        font-style: normal;
+        font-size: 18px;
+        line-height: 180%;
+      }
+    }
+
+    .menu {
+      ul {
+        display: flex;
+        gap: 48px;
+        list-style: none;
+        font-family: "Raleway", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 500;
+        font-style: normal;
+        font-size: 18px;
+        line-height: 28px;
+      }
+    }
+  }
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+
+  .hero-text {
+    width: 486px;
+    height: 408px;
+    margin-top: 55px;
+    margin-right: 114px;
+    h5 {
+      font-family: "Nunito", sans-serif;
+      font-optical-sizing: auto;
+      font-weight: 700;
+      font-style: normal;
+      font-size: 20px;
+      line-height: 100%;
+      letter-spacing: 0%;
+      text-transform: uppercase;
+      color: rgba(253, 196, 53, 1);
+    }
+    h2 {
+      font-family: Playfair Display;
+      font-weight: 700;
+      font-size: 64px;
+      leading-trim: NONE;
+      line-height: 120%;
+      letter-spacing: 0%;
+      margin-top: 12px;
+    }
+
+    p {
+      font-family: Nunito;
+      font-weight: 400;
+      font-size: 24px;
+      line-height: 36px;
+      letter-spacing: 0%;
+      margin: 32px 0;
+    }
+
+    button {
+      font-family: Roboto;
+      font-weight: 500;
+      font-size: 18px;
+      line-height: 150%;
+      letter-spacing: 0%;
+      border-radius: 10px;
+      width: 115px;
+      height: 43px;
+    }
+
+    .project-btn {
+      background-color: #fdc435;
+      border: none;
+      margin-right: 12px;
+    }
+
+    .linkedin-btn {
+      border: 2px solid rgba(37, 40, 43, 1);
+      background-color: rgb(249, 250, 255);
+    }
+  }
+
+  .hero-image {
+    position: absolute;
+    right: 0;
+    top: 0;
+  }
+}
+
+.projects {
+  margin-top: 144px;
+  .projects-header {
+    h1 {
+      font-family: Playfair Display;
+      font-weight: 700;
+      font-size: 48px;
+      line-height: 72px;
+      letter-spacing: 0%;
+      text-align: center;
+    }
+
+    h1::after {
+      content: "";
+      display: block;
+      width: 100px;
+      height: 4px;
+      background-color: rgba(253, 196, 53, 1);
+      margin: 4px auto 0;
+    }
+  }
+
+  .card-wrapper {
+    .card {
+      width: 992px;
+      height: 524px;
+      margin-left: 102px;
+      margin-top: 80px;
+      display: flex;
+      justify-content: center;
+
+      border-radius: 10px;
+      box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    }
+    .card .card-text {
+      width: 406px;
+      height: 232px;
+      margin: 146px 38px 145px 50px;
+      h2 {
+        font-family: Playfair Display;
+        font-weight: 700;
+        font-size: 40px;
+        line-height: 150%;
+        letter-spacing: 0%;
+      }
+      p {
+        font-family: Nunito;
+        font-weight: 400;
+        font-size: 18px;
+        margin: 24px 0px;
+        line-height: 150%;
+        letter-spacing: 0%;
+        color: #828282;
+      }
+
+      button {
+        background-color: rgb(255, 255, 255);
+        width: 150;
+        height: 43;
+        opacity: 1;
+        border-radius: 24px;
+        padding-top: 8px;
+        padding-right: 24px;
+        padding-bottom: 8px;
+        padding-left: 24px;
+        border-width: 1px;
+        border: 1px solid rgba(37, 40, 43, 1);
+      }
+    }
+
+    .card-image img{
+        border-radius: 10px;
+    }
+  }
+}
+
+footer {
+  margin-top: 144px;
+  position: relative;
+  .footer-wrapper{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 56px;
+  }
+  .footer-header {
+    h1 {
+      font-family: Playfair Display;
+      font-weight: 700;
+      font-size: 48px;
+      line-height: 72px;
+      letter-spacing: 0%;
+      text-align: center;
+    }
+
+    h1::after {
+      content: "";
+      display: block;
+      width: 100px;
+      height: 4px;
+      background-color: rgba(253, 196, 53, 1);
+      margin: 4px auto 0;
+    }
+  }
+
+  form {
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    
+    input {
+      width: 400px;
+      height: 40px;
+      border: 1px solid #c0bfbf;
+      border-radius: 10px;
+      margin-top: 8px;
+    }
+
+    #message {
+      height: 160px;
+    }
+
+    .send-btn {
+      width: 89px;
+      height: 43px;
+      opacity: 1;
+      border-radius: 8px;
+      padding-top: 8px;
+      padding-right: 24px;
+      padding-bottom: 8px;
+      padding-left: 24px;
+      background: rgba(253, 196, 53, 1);
+      border: none;
+    }
+  }
+
+  .icons{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    img{
+        width: 37.5px;
+        height: 37.5px;
+    }
+  }
+
+  .end-text{
+    color: #828282;
+    font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  }
+  .footer-image{
+    bottom: 0;
+    width: 100%;
+    overflow: hidden;
+  }
+}
